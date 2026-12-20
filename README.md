@@ -16,16 +16,16 @@ Use paired visible and infrared images with matching relative filenames. Set `--
 
 ```bash
 python train.py \
-  --vis-dir data/train/vis \
-  --ir-dir data/train/ir \
-  --sam-checkpoint weights/sam_vit_h_4b8939.pth \
-  --sam-type vit_h \
-  --output-dir checkpoints/run01 \
-  --device cuda:0 \
-  --batch-size 4 \
-  --img-size 256 \
-  --epochs 100 \
-  --warmup-epochs 10
+  --vis-dir \
+  --ir-dir \
+  --sam-checkpoint \
+  --sam-type \
+  --output-dir \
+  --device \
+  --batch-size \
+  --img-size \
+  --epochs \
+  --warmup-epochs
 ```
 
 ## To Test
@@ -34,11 +34,11 @@ Testing fuses the original visible image with the randomly deformed infrared ima
 
 ```bash
 python inference.py \
-  --vis-dir data/test/vis \
-  --ir-dir data/test/ir \
-  --checkpoint checkpoints/run01/models/epoch_0100.pth \
-  --output-dir outputs/run01 \
-  --img-size 256 \
-  --device cuda:0 \
-  --workers 0
+  --vis-dir \
+  --ir-dir \
+  --checkpoint \
+  --output-dir \
+  --img-size \
+  --device \
+  --workers
 ```
