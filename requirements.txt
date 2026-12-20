@@ -1,0 +1,7 @@
+torch>=2.6
+torchvision>=0.21
+numpy>=1.24
+Pillow>=9.1
+opencv-python-headless>=4.6
+tqdm>=4.64
+kornia==0.5.11
