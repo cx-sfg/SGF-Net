@@ -10,6 +10,16 @@ Xiao Lin, Xu Chen, Yan Li, and Ping Li.
 python -m pip install -r requirements.txt
 ```
 
+### Install Segment Anything (SAM)
+
+Install the original Segment Anything (SAM) package using the following command:
+
+```bash
+python -m pip install git+https://github.com/facebookresearch/segment-anything.git
+```
+
+Download the corresponding SAM checkpoint separately. Set `--sam-checkpoint` and `--sam-type` to match the downloaded weights.
+
 ## To Train
 
 Use paired visible and infrared images with matching relative filenames. Set `--sam-checkpoint` and `--sam-type` to match your SAM weights.
